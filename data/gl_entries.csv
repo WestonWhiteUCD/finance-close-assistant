@@ -1,0 +1,301 @@
+entry_id,date,account_code,account_name,department,debit,credit,description
+JE-1000,2025-04-21,4100,Revenue - Services,Finance,0.0,37206.75,Period transaction #1
+JE-1001,2025-04-08,6000,Salaries & Benefits,Engineering,36955.33,0.0,Period transaction #2
+JE-1002,2025-04-22,4100,Revenue - Services,Operations,0.0,21385.13,Period transaction #3
+JE-1003,2025-04-01,4100,Revenue - Services,Engineering,0.0,12016.71,Period transaction #4
+JE-1004,2025-04-20,4000,Revenue - Product,Operations,0.0,10342.46,Period transaction #5
+JE-1005,2025-04-21,6300,General & Administrative,Engineering,22735.85,0.0,Period transaction #6
+JE-1006,2025-04-09,4000,Revenue - Product,Engineering,0.0,35057.9,Period transaction #7
+JE-1007,2025-04-11,6100,Marketing & Advertising,Engineering,11158.03,0.0,Period transaction #8
+JE-1008,2025-04-25,6200,Research & Development,Finance,5090.92,0.0,Period transaction #9
+JE-1009,2025-04-04,6200,Research & Development,Sales,30384.44,0.0,Period transaction #10
+JE-1010,2025-04-26,4000,Revenue - Product,Marketing,0.0,27043.29,Period transaction #11
+JE-1011,2025-04-30,6300,General & Administrative,Finance,27826.01,0.0,Period transaction #12
+JE-1012,2025-04-27,6200,Research & Development,Operations,10018.29,0.0,Period transaction #13
+JE-1013,2025-04-03,4000,Revenue - Product,Engineering,0.0,38766.88,Period transaction #14
+JE-1014,2025-04-03,6000,Salaries & Benefits,Finance,19316.25,0.0,Period transaction #15
+JE-1015,2025-04-15,6200,Research & Development,Engineering,18823.96,0.0,Period transaction #16
+JE-1016,2025-04-07,6100,Marketing & Advertising,Finance,30651.98,0.0,Period transaction #17
+JE-1017,2025-04-06,6000,Salaries & Benefits,Engineering,23381.88,0.0,Period transaction #18
+JE-1018,2025-04-09,6000,Salaries & Benefits,Sales,42221.17,0.0,Period transaction #19
+JE-1019,2025-04-25,4000,Revenue - Product,Engineering,0.0,41179.23,Period transaction #20
+JE-1020,2025-04-26,6200,Research & Development,Marketing,13753.17,0.0,Period transaction #21
+JE-1021,2025-04-07,6200,Research & Development,Engineering,32944.21,0.0,Period transaction #22
+JE-1022,2025-04-13,6400,Depreciation,Engineering,13611.57,0.0,Period transaction #23
+JE-1023,2025-04-08,6100,Marketing & Advertising,Operations,21707.47,0.0,Period transaction #24
+JE-1024,2025-04-19,6300,General & Administrative,Sales,11356.38,0.0,Period transaction #25
+JE-1025,2025-04-05,6400,Depreciation,Finance,37911.22,0.0,Period transaction #26
+JE-1026,2025-04-28,4100,Revenue - Services,Engineering,0.0,31558.58,Period transaction #27
+JE-1027,2025-04-26,6300,General & Administrative,Operations,3644.62,0.0,Period transaction #28
+JE-1028,2025-04-13,6400,Depreciation,Operations,12945.0,0.0,Period transaction #29
+JE-1029,2025-04-18,4000,Revenue - Product,Finance,0.0,34244.66,Period transaction #30
+JE-1030,2025-04-18,6100,Marketing & Advertising,Sales,6021.83,0.0,Period transaction #31
+JE-1031,2025-04-14,5000,Cost of Goods Sold,Marketing,660.64,0.0,Period transaction #32
+JE-1032,2025-04-24,6100,Marketing & Advertising,Operations,38217.13,0.0,Period transaction #33
+JE-1033,2025-04-17,4100,Revenue - Services,Sales,0.0,42162.63,Period transaction #34
+JE-1034,2025-04-17,6000,Salaries & Benefits,Engineering,19008.74,0.0,Period transaction #35
+JE-1035,2025-04-06,4000,Revenue - Product,Operations,0.0,16545.72,Period transaction #36
+JE-1036,2025-04-01,4100,Revenue - Services,Sales,0.0,43996.73,Period transaction #37
+JE-1037,2025-04-27,6100,Marketing & Advertising,Engineering,3367.3,0.0,Period transaction #38
+JE-1038,2025-04-29,4100,Revenue - Services,Finance,0.0,36729.43,Period transaction #39
+JE-1039,2025-04-27,4100,Revenue - Services,Operations,0.0,38408.8,Period transaction #40
+JE-1040,2025-04-05,6400,Depreciation,Operations,8673.78,0.0,Period transaction #41
+JE-1041,2025-04-17,6300,General & Administrative,Engineering,46481.22,0.0,Period transaction #42
+JE-1042,2025-04-25,6000,Salaries & Benefits,Sales,20250.12,0.0,Period transaction #43
+JE-1043,2025-04-22,6200,Research & Development,Marketing,45030.9,0.0,Period transaction #44
+JE-1044,2025-04-15,4100,Revenue - Services,Engineering,0.0,11622.52,Period transaction #45
+JE-1045,2025-04-11,4000,Revenue - Product,Operations,0.0,27919.12,Period transaction #46
+JE-1046,2025-04-19,6000,Salaries & Benefits,Finance,4014.16,0.0,Period transaction #47
+JE-1047,2025-04-21,4000,Revenue - Product,Engineering,0.0,3836.32,Period transaction #48
+JE-1048,2025-04-02,6200,Research & Development,Finance,25950.73,0.0,Period transaction #49
+JE-1049,2025-04-09,6400,Depreciation,Engineering,27192.08,0.0,Period transaction #50
+JE-1050,2025-04-24,6400,Depreciation,Engineering,532623.95,0.0,Period transaction #51
+JE-1051,2025-04-07,4100,Revenue - Services,Finance,0.0,33119.65,Period transaction #52
+JE-1052,2025-04-12,6300,General & Administrative,Marketing,23617.72,0.0,Period transaction #53
+JE-1053,2025-04-24,4000,Revenue - Product,Finance,0.0,3500.33,Period transaction #54
+JE-1054,2025-04-24,6200,Research & Development,Finance,12808.49,0.0,Period transaction #55
+JE-1055,2025-04-07,6400,Depreciation,Engineering,21383.14,0.0,Period transaction #56
+JE-1056,2025-04-09,6400,Depreciation,Engineering,43787.05,0.0,Period transaction #57
+JE-1057,2025-04-03,6400,Depreciation,Operations,5346.48,0.0,Period transaction #58
+JE-1058,2025-04-21,4000,Revenue - Product,Finance,0.0,46355.17,Period transaction #59
+JE-1059,2025-04-28,6000,Salaries & Benefits,Engineering,20617.5,0.0,Period transaction #60
+JE-1060,2025-04-16,6000,Salaries & Benefits,Marketing,45170.92,0.0,Period transaction #61
+JE-1061,2025-04-06,6300,General & Administrative,Finance,49272.79,0.0,Period transaction #62
+JE-1062,2025-04-09,6400,Depreciation,Sales,21438.87,0.0,Period transaction #63
+JE-1063,2025-04-24,6400,Depreciation,Engineering,9899.94,0.0,Period transaction #64
+JE-1064,2025-04-07,4000,Revenue - Product,Operations,0.0,36918.99,Period transaction #65
+JE-1065,2025-04-02,6200,Research & Development,Finance,2982.05,0.0,Period transaction #66
+JE-1066,2025-04-16,5000,Cost of Goods Sold,Finance,48058.56,0.0,Period transaction #67
+JE-1067,2025-04-03,5000,Cost of Goods Sold,Finance,29954.24,0.0,Period transaction #68
+JE-1068,2025-04-22,6000,Salaries & Benefits,Marketing,6434.39,0.0,Period transaction #69
+JE-1069,2025-04-29,6000,Salaries & Benefits,Operations,29928.7,0.0,Period transaction #70
+JE-1070,2025-04-20,4100,Revenue - Services,Marketing,0.0,33039.97,Period transaction #71
+JE-1071,2025-04-19,6200,Research & Development,Sales,10610.83,0.0,Period transaction #72
+JE-1072,2025-04-23,6200,Research & Development,Engineering,13647.92,0.0,Period transaction #73
+JE-1073,2025-04-05,6100,Marketing & Advertising,Marketing,16150.77,0.0,Period transaction #74
+JE-1074,2025-04-25,4100,Revenue - Services,Finance,0.0,23185.13,Period transaction #75
+JE-1075,2025-04-19,4100,Revenue - Services,Finance,0.0,27112.9,Period transaction #76
+JE-1076,2025-04-17,6100,Marketing & Advertising,Engineering,46696.34,0.0,Period transaction #77
+JE-1077,2025-04-29,4100,Revenue - Services,Engineering,0.0,18791.59,Period transaction #78
+JE-1078,2025-04-06,6400,Depreciation,Operations,35325.23,0.0,Period transaction #79
+JE-1079,2025-04-20,4000,Revenue - Product,Operations,0.0,15319.25,Period transaction #80
+JE-1080,2025-04-22,4100,Revenue - Services,Engineering,0.0,13591.06,Period transaction #81
+JE-1081,2025-04-29,4100,Revenue - Services,Operations,0.0,8194.67,Period transaction #82
+JE-1082,2025-04-10,6000,Salaries & Benefits,Sales,10578.07,0.0,Period transaction #83
+JE-1083,2025-04-21,6100,Marketing & Advertising,Operations,24682.33,0.0,Period transaction #84
+JE-1084,2025-04-29,4000,Revenue - Product,Finance,0.0,31897.08,Period transaction #85
+JE-1085,2025-04-27,6100,Marketing & Advertising,Finance,675.51,0.0,Period transaction #86
+JE-1086,2025-04-25,5000,Cost of Goods Sold,Sales,8498.31,0.0,Period transaction #87
+JE-1087,2025-04-15,6300,General & Administrative,Operations,978.65,0.0,Period transaction #88
+JE-1088,2025-04-03,5000,Cost of Goods Sold,Operations,2283.39,0.0,Period transaction #89
+JE-1089,2025-04-12,5000,Cost of Goods Sold,Marketing,6808.55,0.0,Period transaction #90
+JE-1090,2025-04-10,6200,Research & Development,Finance,44996.77,0.0,Period transaction #91
+JE-1091,2025-04-07,6000,Salaries & Benefits,Finance,18007.09,0.0,Period transaction #92
+JE-1092,2025-04-18,6300,General & Administrative,Operations,37599.14,0.0,Period transaction #93
+JE-1093,2025-04-30,6000,Salaries & Benefits,Engineering,48822.2,0.0,Period transaction #94
+JE-1094,2025-04-26,5000,Cost of Goods Sold,Marketing,1726.92,0.0,Period transaction #95
+JE-1095,2025-04-24,6200,Research & Development,Marketing,40210.64,0.0,Period transaction #96
+JE-1096,2025-04-28,6000,Salaries & Benefits,Sales,8380.29,0.0,Period transaction #97
+JE-1097,2025-04-23,4100,Revenue - Services,Marketing,0.0,43672.26,Period transaction #98
+JE-1098,2025-04-28,6400,Depreciation,Engineering,10378.86,0.0,Period transaction #99
+JE-1099,2025-04-30,6400,Depreciation,Sales,15606.95,0.0,Period transaction #100
+JE-1100,2025-04-26,6000,Salaries & Benefits,Engineering,1671.39,0.0,Period transaction #101
+JE-1101,2025-04-07,6300,General & Administrative,Sales,14290.85,0.0,Period transaction #102
+JE-1102,2025-04-03,6100,Marketing & Advertising,Sales,32253.35,0.0,Period transaction #103
+JE-1103,2025-04-13,6200,Research & Development,Finance,6209.42,0.0,Period transaction #104
+JE-1104,2025-04-09,5000,Cost of Goods Sold,Operations,48145.45,0.0,Period transaction #105
+JE-1105,2025-04-09,4000,Revenue - Product,Finance,0.0,30030.28,Period transaction #106
+JE-1106,2025-04-12,6200,Research & Development,Marketing,30507.34,0.0,Period transaction #107
+JE-1107,2025-04-17,4100,Revenue - Services,Marketing,0.0,45025.48,Period transaction #108
+JE-1108,2025-04-07,6100,Marketing & Advertising,Finance,35584.87,0.0,Period transaction #109
+JE-1109,2025-04-01,6000,Salaries & Benefits,Sales,21849.22,0.0,Period transaction #110
+JE-1110,2025-04-22,6200,Research & Development,Operations,16038.82,0.0,Period transaction #111
+JE-1111,2025-04-28,4100,Revenue - Services,Sales,0.0,25602.56,Period transaction #112
+JE-1112,2025-04-22,6300,General & Administrative,Sales,20418.82,0.0,Period transaction #113
+JE-1113,2025-04-10,5000,Cost of Goods Sold,Engineering,21312.09,0.0,Period transaction #114
+JE-1114,2025-04-13,5000,Cost of Goods Sold,Operations,28670.71,0.0,Period transaction #115
+JE-1115,2025-04-13,4000,Revenue - Product,Sales,0.0,14702.23,Period transaction #116
+JE-1116,2025-04-14,6200,Research & Development,Marketing,22368.41,0.0,Period transaction #117
+JE-1117,2025-04-22,6000,Salaries & Benefits,Operations,23922.72,0.0,Period transaction #118
+JE-1118,2025-04-29,5000,Cost of Goods Sold,Finance,14547.43,0.0,Period transaction #119
+JE-1119,2025-04-22,6200,Research & Development,Finance,41011.96,0.0,Period transaction #120
+JE-1120,2025-04-25,6000,Salaries & Benefits,Sales,11619.71,0.0,Period transaction #121
+JE-1121,2025-04-07,5000,Cost of Goods Sold,Finance,2787.58,0.0,Period transaction #122
+JE-1122,2025-04-16,4100,Revenue - Services,Marketing,0.0,21014.83,Period transaction #123
+JE-1123,2025-04-21,6000,Salaries & Benefits,Marketing,24971.67,0.0,Period transaction #124
+JE-1124,2025-04-08,5000,Cost of Goods Sold,Finance,44686.66,0.0,Period transaction #125
+JE-1125,2025-04-28,4100,Revenue - Services,Marketing,0.0,11332.64,Period transaction #126
+JE-1126,2025-04-26,6400,Depreciation,Finance,28091.59,0.0,Period transaction #127
+JE-1127,2025-04-30,4100,Revenue - Services,Marketing,0.0,7100.29,Period transaction #128
+JE-1128,2025-04-15,6200,Research & Development,Marketing,30826.29,0.0,Period transaction #129
+JE-1129,2025-04-24,6300,General & Administrative,Operations,22572.72,0.0,Period transaction #130
+JE-1130,2025-04-06,6400,Depreciation,Marketing,13329.98,0.0,Period transaction #131
+JE-1131,2025-04-08,6100,Marketing & Advertising,Operations,24487.55,0.0,Period transaction #132
+JE-1132,2025-04-08,6100,Marketing & Advertising,Marketing,4335.43,0.0,Period transaction #133
+JE-1133,2025-04-10,6000,Salaries & Benefits,Sales,17124.45,0.0,Period transaction #134
+JE-1134,2025-04-29,4100,Revenue - Services,Engineering,0.0,7966.12,Period transaction #135
+JE-1135,2025-04-13,5000,Cost of Goods Sold,Engineering,3679.33,0.0,Period transaction #136
+JE-1136,2025-04-14,6200,Research & Development,Operations,23563.25,0.0,Period transaction #137
+JE-1137,2025-04-02,6000,Salaries & Benefits,Marketing,19779.1,0.0,Period transaction #138
+JE-1138,2025-04-25,4000,Revenue - Product,Operations,0.0,19328.86,Period transaction #139
+JE-1139,2025-04-01,6200,Research & Development,Sales,37797.02,0.0,Period transaction #140
+JE-1140,2025-04-28,6300,General & Administrative,Operations,37502.03,0.0,Period transaction #141
+JE-1141,2025-04-18,6000,Salaries & Benefits,Marketing,11361.37,0.0,Period transaction #142
+JE-1142,2025-04-14,6400,Depreciation,Finance,19748.43,0.0,Period transaction #143
+JE-1143,2025-04-22,6300,General & Administrative,Engineering,42105.03,0.0,Period transaction #144
+JE-1144,2025-04-30,5000,Cost of Goods Sold,Operations,26939.12,0.0,Period transaction #145
+JE-1145,2025-04-30,6300,General & Administrative,Operations,28437.4,0.0,Period transaction #146
+JE-1146,2025-04-01,4100,Revenue - Services,Marketing,0.0,7217.12,Period transaction #147
+JE-1147,2025-04-15,5000,Cost of Goods Sold,Finance,13377.74,0.0,Period transaction #148
+JE-1148,2025-04-11,6000,Salaries & Benefits,Marketing,16678.87,0.0,Period transaction #149
+JE-1149,2025-04-25,6300,General & Administrative,Sales,37724.49,0.0,Period transaction #150
+JE-1150,2025-04-27,6300,General & Administrative,Sales,414607.39,0.0,Period transaction #151
+JE-1151,2025-04-24,4000,Revenue - Product,Sales,0.0,11599.0,Period transaction #152
+JE-1152,2025-04-03,4000,Revenue - Product,Finance,0.0,47505.78,Period transaction #153
+JE-1153,2025-04-07,4000,Revenue - Product,Operations,0.0,8042.93,Period transaction #154
+JE-1154,2025-04-05,6400,Depreciation,Finance,28416.49,0.0,Period transaction #155
+JE-1155,2025-04-07,6400,Depreciation,Sales,38461.46,0.0,Period transaction #156
+JE-1156,2025-04-06,4100,Revenue - Services,Engineering,0.0,48253.68,Period transaction #157
+JE-1157,2025-04-04,4000,Revenue - Product,Sales,0.0,29001.94,Period transaction #158
+JE-1158,2025-04-30,6300,General & Administrative,Marketing,47102.79,0.0,Period transaction #159
+JE-1159,2025-04-07,4100,Revenue - Services,Operations,0.0,34685.41,Period transaction #160
+JE-1160,2025-04-21,6000,Salaries & Benefits,Finance,35011.05,0.0,Period transaction #161
+JE-1161,2025-04-10,4100,Revenue - Services,Operations,0.0,39240.45,Period transaction #162
+JE-1162,2025-04-12,6300,General & Administrative,Sales,3913.36,0.0,Period transaction #163
+JE-1163,2025-04-21,6200,Research & Development,Finance,42553.99,0.0,Period transaction #164
+JE-1164,2025-04-27,6400,Depreciation,Finance,21959.41,0.0,Period transaction #165
+JE-1165,2025-04-12,6400,Depreciation,Engineering,22056.61,0.0,Period transaction #166
+JE-1166,2025-04-24,6100,Marketing & Advertising,Operations,40505.86,0.0,Period transaction #167
+JE-1167,2025-04-18,6400,Depreciation,Marketing,22060.94,0.0,Period transaction #168
+JE-1168,2025-04-24,6100,Marketing & Advertising,Sales,42659.8,0.0,Period transaction #169
+JE-1169,2025-04-27,4100,Revenue - Services,Sales,0.0,44140.74,Period transaction #170
+JE-1170,2025-04-08,6400,Depreciation,Operations,30711.42,0.0,Period transaction #171
+JE-1171,2025-04-13,6200,Research & Development,Finance,24968.17,0.0,Period transaction #172
+JE-1172,2025-04-11,5000,Cost of Goods Sold,Marketing,10999.93,0.0,Period transaction #173
+JE-1173,2025-04-26,6100,Marketing & Advertising,Sales,14343.1,0.0,Period transaction #174
+JE-1174,2025-04-20,6100,Marketing & Advertising,Operations,1002.48,0.0,Period transaction #175
+JE-1175,2025-04-07,4100,Revenue - Services,Engineering,0.0,36143.7,Period transaction #176
+JE-1176,2025-04-16,6000,Salaries & Benefits,Marketing,32472.19,0.0,Period transaction #177
+JE-1177,2025-04-16,6400,Depreciation,Finance,5106.14,0.0,Period transaction #178
+JE-1178,2025-04-08,6300,General & Administrative,Engineering,15657.2,0.0,Period transaction #179
+JE-1179,2025-04-19,6200,Research & Development,Marketing,27896.91,0.0,Period transaction #180
+JE-1180,2025-04-12,6300,General & Administrative,Operations,16874.17,0.0,Period transaction #181
+JE-1181,2025-04-23,6400,Depreciation,Sales,15677.84,0.0,Period transaction #182
+JE-1182,2025-04-08,4100,Revenue - Services,Engineering,0.0,16119.62,Period transaction #183
+JE-1183,2025-04-24,5000,Cost of Goods Sold,Engineering,11211.04,0.0,Period transaction #184
+JE-1184,2025-04-16,6100,Marketing & Advertising,Operations,48842.05,0.0,Period transaction #185
+JE-1185,2025-04-17,6100,Marketing & Advertising,Finance,41715.1,0.0,Period transaction #186
+JE-1186,2025-04-10,6000,Salaries & Benefits,Sales,9382.36,0.0,Period transaction #187
+JE-1187,2025-04-01,5000,Cost of Goods Sold,Sales,2753.03,0.0,Period transaction #188
+JE-1188,2025-04-02,6100,Marketing & Advertising,Engineering,32074.55,0.0,Period transaction #189
+JE-1189,2025-04-25,6400,Depreciation,Finance,43699.63,0.0,Period transaction #190
+JE-1190,2025-04-19,6100,Marketing & Advertising,Marketing,24196.35,0.0,Period transaction #191
+JE-1191,2025-04-11,5000,Cost of Goods Sold,Finance,12997.68,0.0,Period transaction #192
+JE-1192,2025-04-28,6400,Depreciation,Finance,41194.72,0.0,Period transaction #193
+JE-1193,2025-04-13,6400,Depreciation,Finance,29062.55,0.0,Period transaction #194
+JE-1194,2025-04-22,4000,Revenue - Product,Engineering,0.0,7885.28,Period transaction #195
+JE-1195,2025-04-19,6100,Marketing & Advertising,Finance,49698.95,0.0,Period transaction #196
+JE-1196,2025-04-04,6300,General & Administrative,Operations,30008.28,0.0,Period transaction #197
+JE-1197,2025-04-20,6000,Salaries & Benefits,Operations,19328.71,0.0,Period transaction #198
+JE-1198,2025-04-30,6400,Depreciation,Sales,43078.25,0.0,Period transaction #199
+JE-1199,2025-04-14,6100,Marketing & Advertising,Operations,31240.85,0.0,Period transaction #200
+JE-1200,2025-04-20,4100,Revenue - Services,Engineering,0.0,31462.99,Period transaction #201
+JE-1201,2025-04-09,4100,Revenue - Services,Engineering,0.0,12373.33,Period transaction #202
+JE-1202,2025-04-18,4100,Revenue - Services,Engineering,0.0,632.45,Period transaction #203
+JE-1203,2025-04-15,6400,Depreciation,Sales,2115.67,0.0,Period transaction #204
+JE-1204,2025-04-10,6100,Marketing & Advertising,Marketing,4023.4,0.0,Period transaction #205
+JE-1205,2025-04-08,6100,Marketing & Advertising,Operations,33228.56,0.0,Period transaction #206
+JE-1206,2025-04-30,6000,Salaries & Benefits,Marketing,6181.43,0.0,Period transaction #207
+JE-1207,2025-04-08,5000,Cost of Goods Sold,Sales,41418.24,0.0,Period transaction #208
+JE-1208,2025-04-03,4000,Revenue - Product,Engineering,0.0,39735.11,Period transaction #209
+JE-1209,2025-04-20,6100,Marketing & Advertising,Marketing,6655.51,0.0,Period transaction #210
+JE-1210,2025-04-23,6100,Marketing & Advertising,Marketing,47162.47,0.0,Period transaction #211
+JE-1211,2025-04-17,6400,Depreciation,Marketing,4481.87,0.0,Period transaction #212
+JE-1212,2025-04-02,6300,General & Administrative,Sales,30383.83,0.0,Period transaction #213
+JE-1213,2025-04-01,4100,Revenue - Services,Engineering,0.0,48114.6,Period transaction #214
+JE-1214,2025-04-27,4000,Revenue - Product,Sales,0.0,29024.23,Period transaction #215
+JE-1215,2025-04-25,5000,Cost of Goods Sold,Marketing,26188.71,0.0,Period transaction #216
+JE-1216,2025-04-15,6100,Marketing & Advertising,Engineering,49848.8,0.0,Period transaction #217
+JE-1217,2025-04-14,6400,Depreciation,Finance,23765.51,0.0,Period transaction #218
+JE-1218,2025-04-14,6200,Research & Development,Sales,33671.61,0.0,Period transaction #219
+JE-1219,2025-04-28,5000,Cost of Goods Sold,Sales,20876.43,0.0,Period transaction #220
+JE-1220,2025-04-16,6100,Marketing & Advertising,Marketing,40771.52,0.0,Period transaction #221
+JE-1221,2025-04-18,4000,Revenue - Product,Marketing,0.0,4858.96,Period transaction #222
+JE-1222,2025-04-09,6200,Research & Development,Finance,48524.14,0.0,Period transaction #223
+JE-1223,2025-04-13,4000,Revenue - Product,Operations,0.0,23367.83,Period transaction #224
+JE-1224,2025-04-02,6000,Salaries & Benefits,Operations,18408.08,0.0,Period transaction #225
+JE-1225,2025-04-25,6400,Depreciation,Marketing,38119.53,0.0,Period transaction #226
+JE-1226,2025-04-07,6100,Marketing & Advertising,Operations,6985.15,0.0,Period transaction #227
+JE-1227,2025-04-10,6400,Depreciation,Marketing,6510.59,0.0,Period transaction #228
+JE-1228,2025-04-21,6000,Salaries & Benefits,Engineering,15882.13,0.0,Period transaction #229
+JE-1229,2025-04-01,6300,General & Administrative,Finance,11622.68,0.0,Period transaction #230
+JE-1230,2025-04-27,4100,Revenue - Services,Marketing,0.0,47379.51,Period transaction #231
+JE-1231,2025-04-21,5000,Cost of Goods Sold,Marketing,46666.33,0.0,Period transaction #232
+JE-1232,2025-04-10,6100,Marketing & Advertising,Marketing,41818.84,0.0,Period transaction #233
+JE-1233,2025-04-16,6000,Salaries & Benefits,Marketing,27787.62,0.0,Period transaction #234
+JE-1234,2025-04-13,6000,Salaries & Benefits,Operations,25657.92,0.0,Period transaction #235
+JE-1235,2025-04-29,5000,Cost of Goods Sold,Finance,14174.25,0.0,Period transaction #236
+JE-1236,2025-04-26,6300,General & Administrative,Sales,46745.3,0.0,Period transaction #237
+JE-1237,2025-04-17,6100,Marketing & Advertising,Finance,14500.53,0.0,Period transaction #238
+JE-1238,2025-04-10,6400,Depreciation,Engineering,22604.1,0.0,Period transaction #239
+JE-1239,2025-04-16,6200,Research & Development,Sales,27819.91,0.0,Period transaction #240
+JE-1240,2025-04-18,6300,General & Administrative,Marketing,46676.19,0.0,Period transaction #241
+JE-1241,2025-04-28,6000,Salaries & Benefits,Engineering,28803.98,0.0,Period transaction #242
+JE-1242,2025-04-08,6300,General & Administrative,Finance,16249.73,0.0,Period transaction #243
+JE-1243,2025-04-16,6300,General & Administrative,Marketing,49426.49,0.0,Period transaction #244
+JE-1244,2025-04-26,5000,Cost of Goods Sold,Marketing,48258.81,0.0,Period transaction #245
+JE-1245,2025-04-05,6200,Research & Development,Finance,43772.42,0.0,Period transaction #246
+JE-1246,2025-04-15,4100,Revenue - Services,Operations,0.0,45566.86,Period transaction #247
+JE-1247,2025-04-01,5000,Cost of Goods Sold,Marketing,43611.18,0.0,Period transaction #248
+JE-1248,2025-04-05,4100,Revenue - Services,Marketing,0.0,39185.5,Period transaction #249
+JE-1249,2025-04-09,6200,Research & Development,Operations,34788.88,0.0,Period transaction #250
+JE-1250,2025-04-21,4100,Revenue - Services,Sales,0.0,550769.76,Period transaction #251
+JE-1251,2025-04-13,6200,Research & Development,Marketing,43682.96,0.0,Period transaction #252
+JE-1252,2025-04-02,4100,Revenue - Services,Engineering,0.0,31742.47,Period transaction #253
+JE-1253,2025-04-30,6100,Marketing & Advertising,Engineering,37464.94,0.0,Period transaction #254
+JE-1254,2025-04-14,4100,Revenue - Services,Finance,0.0,22462.09,Period transaction #255
+JE-1255,2025-04-23,6100,Marketing & Advertising,Finance,2776.55,0.0,Period transaction #256
+JE-1256,2025-04-26,4000,Revenue - Product,Sales,0.0,18243.94,Period transaction #257
+JE-1257,2025-04-14,5000,Cost of Goods Sold,Engineering,26792.73,0.0,Period transaction #258
+JE-1258,2025-04-19,5000,Cost of Goods Sold,Engineering,9165.93,0.0,Period transaction #259
+JE-1259,2025-04-20,6300,General & Administrative,Operations,34315.16,0.0,Period transaction #260
+JE-1260,2025-04-16,5000,Cost of Goods Sold,Engineering,23326.92,0.0,Period transaction #261
+JE-1261,2025-04-09,6400,Depreciation,Sales,33508.62,0.0,Period transaction #262
+JE-1262,2025-04-29,6400,Depreciation,Sales,34041.74,0.0,Period transaction #263
+JE-1263,2025-04-06,4100,Revenue - Services,Marketing,0.0,47289.16,Period transaction #264
+JE-1264,2025-04-19,6100,Marketing & Advertising,Marketing,34670.52,0.0,Period transaction #265
+JE-1265,2025-04-15,6100,Marketing & Advertising,Engineering,49968.99,0.0,Period transaction #266
+JE-1266,2025-04-28,6400,Depreciation,Finance,12241.68,0.0,Period transaction #267
+JE-1267,2025-04-19,6200,Research & Development,Operations,15145.68,0.0,Period transaction #268
+JE-1268,2025-04-23,6100,Marketing & Advertising,Finance,48908.25,0.0,Period transaction #269
+JE-1269,2025-04-22,6300,General & Administrative,Sales,900.85,0.0,Period transaction #270
+JE-1270,2025-04-28,4000,Revenue - Product,Operations,0.0,37386.02,Period transaction #271
+JE-1271,2025-04-27,6100,Marketing & Advertising,Engineering,30549.72,0.0,Period transaction #272
+JE-1272,2025-04-12,6000,Salaries & Benefits,Engineering,31234.11,0.0,Period transaction #273
+JE-1273,2025-04-22,5000,Cost of Goods Sold,Finance,45218.48,0.0,Period transaction #274
+JE-1274,2025-04-21,4000,Revenue - Product,Sales,0.0,39536.22,Period transaction #275
+JE-1275,2025-04-02,6200,Research & Development,Engineering,4961.6,0.0,Period transaction #276
+JE-1276,2025-04-10,6200,Research & Development,Marketing,9194.18,0.0,Period transaction #277
+JE-1277,2025-04-05,6200,Research & Development,Operations,25338.84,0.0,Period transaction #278
+JE-1278,2025-04-09,5000,Cost of Goods Sold,Sales,45745.42,0.0,Period transaction #279
+JE-1279,2025-04-16,6100,Marketing & Advertising,Sales,40309.51,0.0,Period transaction #280
+JE-1280,2025-04-15,4100,Revenue - Services,Engineering,0.0,37830.5,Period transaction #281
+JE-1281,2025-04-08,6300,General & Administrative,Operations,18605.86,0.0,Period transaction #282
+JE-1282,2025-04-26,6300,General & Administrative,Finance,13590.7,0.0,Period transaction #283
+JE-1283,2025-04-04,6400,Depreciation,Sales,33805.0,0.0,Period transaction #284
+JE-1284,2025-04-22,6100,Marketing & Advertising,Operations,19360.76,0.0,Period transaction #285
+JE-1285,2025-04-21,6200,Research & Development,Finance,33904.41,0.0,Period transaction #286
+JE-1286,2025-04-16,4000,Revenue - Product,Operations,0.0,44269.62,Period transaction #287
+JE-1287,2025-04-18,6200,Research & Development,Operations,11457.68,0.0,Period transaction #288
+JE-1288,2025-04-03,6400,Depreciation,Sales,32637.35,0.0,Period transaction #289
+JE-1289,2025-04-04,5000,Cost of Goods Sold,Finance,47339.95,0.0,Period transaction #290
+JE-1290,2025-04-10,6400,Depreciation,Finance,5311.0,0.0,Period transaction #291
+JE-1291,2025-04-29,5000,Cost of Goods Sold,Marketing,22955.37,0.0,Period transaction #292
+JE-1292,2025-04-22,6300,General & Administrative,Operations,37242.32,0.0,Period transaction #293
+JE-1293,2025-04-05,6300,General & Administrative,Finance,41767.81,0.0,Period transaction #294
+JE-1294,2025-04-20,6300,General & Administrative,Sales,2119.46,0.0,Period transaction #295
+JE-1295,2025-04-12,6000,Salaries & Benefits,Marketing,22512.45,0.0,Period transaction #296
+JE-1296,2025-04-08,6200,Research & Development,Finance,49055.92,0.0,Period transaction #297
+JE-1297,2025-04-12,6200,Research & Development,Finance,20207.91,0.0,Period transaction #298
+JE-1298,2025-04-07,4100,Revenue - Services,Marketing,0.0,5037.83,Period transaction #299
+JE-1299,2025-04-07,4000,Revenue - Product,Finance,0.0,39446.33,Period transaction #300

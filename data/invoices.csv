@@ -1,0 +1,61 @@
+invoice_id,vendor,amount,issue_date,due_date,paid,department
+INV-2000,Acme Corp,11412.46,2025-02-26,2025-03-28,True,Sales
+INV-2001,TechSupply Inc,47519.38,2025-04-06,2025-05-06,False,Finance
+INV-2002,TechSupply Inc,59595.73,2025-02-26,2025-03-28,True,Operations
+INV-2003,FastShip Co,36413.74,2025-02-22,2025-03-24,True,Sales
+INV-2004,FastShip Co,40803.26,2025-03-19,2025-04-18,True,Operations
+INV-2005,CloudBase Systems,42194.65,2025-02-17,2025-03-19,True,Marketing
+INV-2006,Acme Corp,79888.35,2025-03-28,2025-04-27,False,Marketing
+INV-2007,FastShip Co,57279.7,2025-03-14,2025-04-13,True,Marketing
+INV-2008,Global Services LLC,49055.5,2025-02-19,2025-03-21,False,Finance
+INV-2009,CloudBase Systems,47243.81,2025-02-23,2025-03-25,True,Sales
+INV-2010,DataPro Solutions,24296.92,2025-03-11,2025-04-10,False,Operations
+INV-2011,CloudBase Systems,10038.71,2025-03-25,2025-04-24,True,Operations
+INV-2012,TechSupply Inc,34975.53,2025-04-02,2025-05-02,False,Engineering
+INV-2013,FastShip Co,32499.68,2025-03-13,2025-04-12,True,Finance
+INV-2014,CloudBase Systems,21136.29,2025-03-07,2025-04-06,True,Engineering
+INV-2015,FastShip Co,6303.53,2025-03-30,2025-04-29,False,Finance
+INV-2016,CloudBase Systems,59364.88,2025-02-20,2025-03-22,True,Engineering
+INV-2017,DataPro Solutions,45372.99,2025-03-22,2025-04-21,True,Finance
+INV-2018,CloudBase Systems,75349.26,2025-03-13,2025-04-12,True,Marketing
+INV-2019,CloudBase Systems,5064.24,2025-04-11,2025-05-11,False,Sales
+INV-2020,Acme Corp,46655.56,2025-03-25,2025-04-24,True,Engineering
+INV-2021,TechSupply Inc,67934.71,2025-02-24,2025-03-26,True,Sales
+INV-2022,DataPro Solutions,30037.32,2025-04-10,2025-05-10,False,Sales
+INV-2023,FastShip Co,67767.26,2025-03-23,2025-04-22,True,Operations
+INV-2024,DataPro Solutions,3074.05,2025-03-26,2025-04-25,True,Sales
+INV-2025,CloudBase Systems,61230.35,2025-02-16,2025-03-18,True,Sales
+INV-2026,TechSupply Inc,45739.37,2025-03-09,2025-04-08,True,Marketing
+INV-2027,CloudBase Systems,77773.02,2025-02-19,2025-03-21,True,Finance
+INV-2028,DataPro Solutions,17995.5,2025-04-03,2025-05-03,False,Marketing
+INV-2029,Global Services LLC,25619.35,2025-03-16,2025-04-15,True,Sales
+INV-2030,DataPro Solutions,48101.68,2025-04-05,2025-05-05,False,Finance
+INV-2031,DataPro Solutions,4931.24,2025-02-24,2025-03-26,True,Finance
+INV-2032,FastShip Co,39367.27,2025-03-04,2025-04-03,True,Marketing
+INV-2033,DataPro Solutions,9991.58,2025-03-13,2025-04-12,True,Marketing
+INV-2034,CloudBase Systems,47857.61,2025-02-22,2025-03-24,True,Operations
+INV-2035,Global Services LLC,4587.97,2025-03-29,2025-04-28,False,Marketing
+INV-2036,TechSupply Inc,24812.13,2025-03-25,2025-04-24,True,Engineering
+INV-2037,TechSupply Inc,61368.71,2025-04-05,2025-05-05,False,Sales
+INV-2038,FastShip Co,60014.12,2025-03-07,2025-04-06,True,Engineering
+INV-2039,CloudBase Systems,19178.75,2025-02-23,2025-03-25,True,Operations
+INV-2040,CloudBase Systems,64689.81,2025-04-09,2025-05-09,False,Finance
+INV-2041,Acme Corp,35461.35,2025-03-12,2025-04-11,False,Marketing
+INV-2042,Acme Corp,69106.69,2025-04-14,2025-05-14,False,Operations
+INV-2043,CloudBase Systems,51571.19,2025-03-14,2025-04-13,True,Sales
+INV-2044,Global Services LLC,14577.98,2025-02-22,2025-03-24,True,Operations
+INV-2045,Global Services LLC,7962.26,2025-03-16,2025-04-15,False,Finance
+INV-2046,FastShip Co,42393.04,2025-03-02,2025-04-01,True,Marketing
+INV-2047,Global Services LLC,59918.58,2025-04-11,2025-05-11,False,Engineering
+INV-2048,Acme Corp,41328.18,2025-03-08,2025-04-07,True,Finance
+INV-2049,Global Services LLC,28736.88,2025-03-20,2025-04-19,True,Engineering
+INV-2050,Global Services LLC,16584.47,2025-03-02,2025-04-01,True,Operations
+INV-2051,CloudBase Systems,6952.91,2025-02-24,2025-03-26,True,Marketing
+INV-2052,DataPro Solutions,36463.52,2025-03-16,2025-04-15,True,Operations
+INV-2053,DataPro Solutions,26533.45,2025-03-28,2025-04-27,True,Sales
+INV-2054,FastShip Co,35934.44,2025-02-24,2025-03-26,True,Sales
+INV-2055,Global Services LLC,47722.16,2025-04-06,2025-05-06,False,Sales
+INV-2056,FastShip Co,36701.2,2025-03-19,2025-04-18,True,Finance
+INV-2057,Acme Corp,51928.65,2025-03-10,2025-04-09,False,Finance
+INV-2058,FastShip Co,37554.22,2025-03-26,2025-04-25,True,Operations
+INV-2059,CloudBase Systems,71774.26,2025-04-06,2025-05-06,False,Marketing

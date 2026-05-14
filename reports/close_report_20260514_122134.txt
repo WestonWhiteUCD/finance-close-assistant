@@ -1,0 +1,254 @@
+Perfect! Now I have all the data needed. Let me compile the comprehensive month-end close report.
+
+---
+
+# **MONTH-END CLOSE REPORT**
+## **April 2025**
+### Prepared: May 1, 2025
+
+---
+
+## **EXECUTIVE SUMMARY**
+
+The April 2025 month-end close reveals a **net loss of $3,920,278.90** with total revenues of $2,552,375.16 falling significantly short of total expenses of $6,472,654.06. This represents a critical financial situation requiring immediate management attention. The analysis has identified material variances in budget performance, significant GL anomalies, and overdue payables requiring urgent action.
+
+**Key Findings:**
+- 🔴 **Loss Position:** $3.9M net loss (revenue-to-expense ratio of 39%)
+- 🔴 **Budget Variances:** 4 accounts exceeding ±15% variance threshold
+- 🔴 **GL Anomalies:** 3 high-value entries totaling $1.5M flagged for review
+- 🔴 **Overdue AP:** $259,484.53 past due across 8 invoices
+
+---
+
+## **1. PROFIT & LOSS SUMMARY**
+
+### **Revenue Performance**
+| Account | Amount | % of Total |
+|---------|--------|-----------|
+| Revenue - Services (4100) | $1,739,484.20 | 68.2% |
+| Revenue - Product (4000) | $812,890.96 | 31.8% |
+| **Total Revenue** | **$2,552,375.16** | **100.0%** |
+
+### **Expense Breakdown**
+| Account | Amount | % of Total |
+|---------|--------|-----------|
+| Depreciation (6400) | $1,447,922.24 | 22.4% |
+| General & Administrative (6300) | $1,304,373.29 | 20.2% |
+| Marketing & Advertising (6100) | $1,131,273.00 | 17.5% |
+| Research & Development (6200) | $1,012,521.04 | 15.6% |
+| Cost of Goods Sold (5000) | $801,837.15 | 12.4% |
+| Salaries & Benefits (6000) | $774,727.34 | 12.0% |
+| **Total Expenses** | **$6,472,654.06** | **100.0%** |
+
+### **Net Result**
+- **Net Loss:** ($3,920,278.90)
+- **Expense Coverage Ratio:** 39.4% (Revenue/Expenses)
+
+**🚨 CRITICAL CONCERN:** The company is operating at a substantial loss with expenses exceeding revenue by 154%. This is unsustainable and requires immediate strategic review.
+
+---
+
+## **2. GENERAL LEDGER ANOMALIES**
+
+**Flagged: 3 entries exceeding $100,000 threshold**
+
+### **High-Value Entries Requiring Review:**
+
+1. **JE-1250 | April 21, 2025**
+   - Account: 4100 - Revenue - Services
+   - **Amount: $550,769.76 (Credit)**
+   - Department: Sales
+   - Description: Period transaction #251
+   - ⚠️ **Action Required:** Verify revenue recognition for this large services contract. Confirm all deliverables met and proper documentation exists.
+
+2. **JE-1050 | April 24, 2025**
+   - Account: 6400 - Depreciation
+   - **Amount: $532,623.95 (Debit)**
+   - Department: Engineering
+   - Description: Period transaction #51
+   - ⚠️ **Action Required:** This depreciation charge is unusually high. Verify asset disposal or accelerated depreciation schedule. Confirm with fixed asset register.
+
+3. **JE-1150 | April 27, 2025**
+   - Account: 6300 - General & Administrative
+   - **Amount: $414,607.39 (Debit)**
+   - Department: Sales
+   - Description: Period transaction #151
+   - ⚠️ **Action Required:** Abnormally large G&A expense in Sales department. Request detailed breakdown and supporting documentation. May require reclassification.
+
+**Total Anomalous Entries:** $1,498,001.10
+
+**Recommendation:** All three entries should be reviewed by the Controller before close finalization. Request supporting schedules and approvals for each transaction.
+
+---
+
+## **3. BUDGET VARIANCE ANALYSIS**
+
+**Flagged: 4 accounts exceeding ±15% variance threshold**
+
+### **Critical Variances:**
+
+| Account | Budget | Actual | Variance | Variance % | Status |
+|---------|--------|--------|----------|-----------|--------|
+| **Salaries & Benefits (6000)** | $192,294.70 | $263,693.72 | +$71,399.02 | **+37.1%** | 🔴 Over |
+| **R&D (6200)** | $548,276.14 | $647,294.81 | +$99,018.67 | **+18.1%** | 🔴 Over |
+| **G&A (6300)** | $526,371.19 | $432,835.03 | -$93,536.16 | **-17.8%** | 🟢 Under |
+| **Marketing (6100)** | $250,850.97 | $206,651.03 | -$44,199.94 | **-17.6%** | 🟢 Under |
+
+### **Detailed Analysis:**
+
+**1. Salaries & Benefits: +37.1% Overspend ($71.4K over budget)**
+- **Most Critical Variance:** This 37% overrun suggests unplanned headcount additions, bonuses, or incorrect budget allocation
+- **Actions Required:**
+  - Obtain headcount reconciliation from HR
+  - Review for any accrual adjustments or one-time payments
+  - Investigate bonus or commission spikes
+  - Reforecast remaining quarters if this is a new run rate
+
+**2. Research & Development: +18.1% Overspend ($99.0K over budget)**
+- Significant overspend may indicate accelerated project timelines or scope creep
+- **Actions Required:**
+  - Request project expense breakdown from R&D leadership
+  - Verify contractor/consultant charges
+  - Assess impact on product roadmap and budget reallocation needs
+
+**3. General & Administrative: -17.8% Underspend ($93.5K favorable)**
+- Despite underspending vs. budget, note the $414K anomalous entry in this account
+- The budget variance suggests expected expenses haven't materialized
+- **Actions Required:**
+  - Verify no missing accruals or deferred expenses
+  - Confirm no timing issues with vendor invoices
+  - Review the anomalous $414K entry noted in Section 2
+
+**4. Marketing & Advertising: -17.6% Underspend ($44.2K favorable)**
+- Campaign delays or deferred spending
+- **Actions Required:**
+  - Confirm with Marketing on planned vs. actual campaign spend
+  - Assess if budget should be reallocated to later periods
+
+---
+
+## **4. ACCOUNTS PAYABLE AGING**
+
+**🚨 CRITICAL ISSUE: $259,484.53 in overdue invoices**
+
+### **Summary:**
+- **Total Overdue:** $259,484.53
+- **Number of Invoices:** 8
+- **Aging Range:** 2 to 41 days past due
+
+### **Aged Receivables Detail:**
+
+| Invoice ID | Vendor | Amount | Due Date | Days Overdue | Department |
+|-----------|---------|---------|----------|--------------|------------|
+| INV-2008 | Global Services LLC | $49,055.50 | 03/21/2025 | **41 days** | Finance |
+| INV-2057 | Acme Corp | $51,928.65 | 04/09/2025 | **22 days** | Finance |
+| INV-2010 | DataPro Solutions | $24,296.92 | 04/10/2025 | **21 days** | Operations |
+| INV-2041 | Acme Corp | $35,461.35 | 04/11/2025 | **20 days** | Marketing |
+| INV-2045 | Global Services LLC | $7,962.26 | 04/15/2025 | **16 days** | Finance |
+| INV-2006 | Acme Corp | $79,888.35 | 04/27/2025 | **4 days** | Marketing |
+| INV-2035 | Global Services LLC | $4,587.97 | 04/28/2025 | **3 days** | Marketing |
+| INV-2015 | FastShip Co | $6,303.53 | 04/29/2025 | **2 days** | Finance |
+
+### **By Vendor:**
+- **Acme Corp:** $167,278.35 (3 invoices) - Largest exposure
+- **Global Services LLC:** $61,605.73 (3 invoices)
+- **DataPro Solutions:** $24,296.92 (1 invoice)
+- **FastShip Co:** $6,303.53 (1 invoice)
+
+### **By Department:**
+- **Marketing:** $119,937.67 (46.2%)
+- **Finance:** $115,249.94 (44.4%)
+- **Operations:** $24,296.92 (9.4%)
+
+### **Critical Concerns:**
+1. **INV-2008 (41 days overdue):** Significantly past due with potential late fees and vendor relationship damage
+2. **Acme Corp:** Three invoices totaling $167K overdue - risk of service interruption
+3. **Cash Flow Management:** With current losses, need to confirm adequate cash reserves
+
+**Immediate Actions Required:**
+- ✅ Contact all vendors to negotiate payment plans or explain delays
+- ✅ Prioritize payment of 41-day overdue invoice (INV-2008)
+- ✅ Review cash position and establish payment schedule for all overdue items
+- ✅ Implement approval workflow to prevent future payment delays
+- ✅ Issue finance hold on new POs with Acme Corp until overdue balance addressed
+
+---
+
+## **5. MONTH-END CLOSE STATISTICS**
+
+- **Total GL Entries:** 300
+- **Date Range:** April 1 - 30, 2025
+- **Departments Tracked:** 5 (Engineering, Finance, Sales, Marketing, Operations)
+- **Total Invoices (April):** 60 invoices totaling $2,333,741.40
+- **Payment Rate:** 65.0% ($1,515,983.01 paid)
+- **Unpaid Balance:** $817,758.39
+
+### **Department Activity:**
+| Department | Total Debits | Total Credits | Entry Count |
+|-----------|--------------|---------------|-------------|
+| Engineering | $1,483,888.26 | $524,680.64 | 61 |
+| Finance | $1,432,878.25 | $412,795.58 | 67 |
+| Sales | $1,389,400.70 | $848,779.98 | 54 |
+| Marketing | $1,155,808.16 | $339,196.84 | 59 |
+| Operations | $1,010,678.69 | $426,922.12 | 59 |
+
+---
+
+## **6. RECOMMENDATIONS & ACTION ITEMS**
+
+### **IMMEDIATE (Within 48 hours):**
+1. ✅ **Resolve AP Crisis:** Contact all overdue vendors, prioritize 41-day overdue invoice
+2. ✅ **Verify GL Anomalies:** Review and obtain supporting documentation for three flagged entries totaling $1.5M
+3. ✅ **Cash Flow Review:** Conduct emergency cash position analysis given $3.9M loss
+
+### **SHORT-TERM (Within 1 week):**
+4. ✅ **Budget Variance Investigation:** Meet with department heads to explain 37% salary overage and 18% R&D overspend
+5. ✅ **Revenue Analysis:** Deep dive into $1.7M services revenue and validate $551K single transaction
+6. ✅ **Depreciation Review:** Investigate $533K depreciation entry with asset management team
+7. ✅ **Expense Controls:** Implement enhanced approval thresholds for transactions >$100K
+
+### **MEDIUM-TERM (Within 2 weeks):**
+8. ✅ **Financial Forecast Update:** Reforecast Q2-Q4 based on actual run rates and loss position
+9. ✅ **Cost Reduction Plan:** Develop expense reduction roadmap to address unsustainable burn rate
+10. ✅ **AP Process Improvement:** Implement automated payment reminders and approval workflows
+11. ✅ **Budget Reallocation:** Adjust departmental budgets based on variance trends
+
+### **GOVERNANCE:**
+12. ✅ **Board Reporting:** Present loss position and corrective action plan to Board
+13. ✅ **Monthly Close Timeline:** Formalize close checklist to catch anomalies earlier
+14. ✅ **Internal Controls:** Review and strengthen controls over large transactions
+
+---
+
+## **7. CLOSE CERTIFICATION**
+
+### **Outstanding Items Before Close:**
+- [ ] Controller review of 3 anomalous GL entries
+- [ ] CFO approval of budget variance explanations
+- [ ] Treasury confirmation of cash adequacy for overdue AP
+- [ ] Department head sign-off on expense reconciliations
+
+### **Risks to Financial Statement Accuracy:**
+- **HIGH:** $1.5M in anomalous entries pending verification
+- **MEDIUM:** Revenue recognition timing on $551K services transaction
+- **MEDIUM:** Completeness of accruals given budget underruns in G&A
+
+**Preliminary Status:** ⚠️ **CONDITIONAL - Subject to resolution of flagged items**
+
+---
+
+## **CONCLUSION**
+
+April 2025 presents a critical financial picture requiring immediate executive attention. The $3.9M net loss, combined with significant budget variances and overdue payables, indicates operational and financial stress. While some favorable variances exist in G&A and Marketing, the 37% salary overrun and overall loss position are unsustainable.
+
+**Priority actions:** Resolve the $259K in overdue AP, validate the three high-value GL entries, and initiate comprehensive financial review with senior leadership to address the structural imbalance between revenue and expenses.
+
+The close should proceed contingently upon resolution of the flagged GL anomalies and development of a credible action plan to address the loss position.
+
+---
+
+**Report Prepared By:** AI Financial Analysis System  
+**Date:** May 1, 2025  
+**Data Source:** GL Entries, Budget vs. Actuals, AP Aging (April 2025)
+
+---

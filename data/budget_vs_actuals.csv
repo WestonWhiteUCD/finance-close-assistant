@@ -1,0 +1,9 @@
+account_code,account_name,budget,actual,variance,variance_pct
+4000,Revenue - Product,206655.83,184192.34,-22463.49,-10.9
+4100,Revenue - Services,373580.55,331067.08,-42513.47,-11.4
+5000,Cost of Goods Sold,477881.84,407919.94,-69961.9,-14.6
+6000,Salaries & Benefits,192294.7,263693.72,71399.02,37.1
+6100,Marketing & Advertising,250850.97,206651.03,-44199.94,-17.6
+6200,Research & Development,548276.14,647294.81,99018.67,18.1
+6300,General & Administrative,526371.19,432835.03,-93536.16,-17.8
+6400,Depreciation,147595.91,129190.7,-18405.21,-12.5
